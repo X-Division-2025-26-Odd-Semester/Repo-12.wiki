@@ -1,4 +1,4 @@
-4.1 Establishing Functions
+**4.1 Establishing Functions**
 |TEAM12|Functions from User Perspective|Functions from Designer Perspective|
 |---|---|---|
 |1|Solving the rubiks cube|Reliable gripping with precise rotations|
@@ -14,21 +14,21 @@
 |11||Led completion display|
 |12||Adaptive to different 3*3 rubik's size|
 |13||Color sensing| 
+<pre><code><pre><code><pre><code>*_**_*</code></pre></code></pre></code></pre>
 
 
-
-4.2 Function Tree
+*4.2 Function Tree*
 
 ![Screenshot_2025-10-04-17-00-56-24_ea36bad45f96b1f8b550501049a7ff61](https://github.com/user-attachments/assets/034ea018-cccf-4415-b14b-9ba5d255dd8b)
 
 
-4.3 Morphological Chart
+*4.3 Morphological Chart*
 ![WhatsApp Image 2025-10-17 at 11 37 01 (1)](https://github.com/user-attachments/assets/c170c28e-36c9-48f0-a650-1ba4cf69f84c)
 
 
 
 
-4.4 Generated Concepts
+*4.4 Generated Concepts*
 Design 1:
 ![WhatsApp Image 2025-10-17 at 10 43 38](https://github.com/user-attachments/assets/46117578-92ab-4c17-a862-fa9931babf09)
 
